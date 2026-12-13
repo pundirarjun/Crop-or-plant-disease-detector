@@ -44,6 +44,21 @@ Upload a leaf image to see the predicted PlantVillage disease and confidence.
 
 ## Train on Kaggle with T4 GPUs
 
+The Kaggle notebook is maintained in this GitHub repository, so it can be imported
+without repeatedly uploading the local `.ipynb` file:
+
+1. Open Kaggle Notebook Editor.
+2. Select **File > Import Notebook**.
+3. Open the **GitHub** tab.
+4. Enter `https://github.com/pundirarjun/Crop-or-plant-disease-detector`.
+5. Select `kaggle_training.ipynb`.
+6. Attach the PlantVillage Dataset through Kaggle's **Add Input** panel.
+7. Enable GPU T4 x2 and run all cells.
+
+After pushing an updated notebook here, import it again from GitHub or
+download/pull the latest file in Kaggle. Dataset files are intentionally excluded
+from GitHub and must be attached separately in Kaggle.
+
 Use [kaggle_training.ipynb](kaggle_training.ipynb) instead of local CPU training:
 
 1. Upload the `plantvillage dataset/color` folder as a Kaggle Dataset.
